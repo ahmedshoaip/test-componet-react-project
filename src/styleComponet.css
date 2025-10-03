@@ -20,12 +20,12 @@
 .post{
     padding: 10px;
     width: 40%;
-    border: 1px solid rgb(15, 103, 103);
+    border: 3px solid rgb(15, 103, 103);
     margin: 0px 20px;
 }
-.my-button{
-    border:3px solid rgb(15, 103, 103); ;
-}
+/* .my-button{
+} */
+
 .my-button button{
      background-color: darkorchid;
     color: white;

@@ -1,13 +1,14 @@
 // import SectionButton from "./SectionButton";
 
-export default function Mypost(){
+export default function Mypost({discrption,content,children}){ 
     return(
       <div className="Parent-post">
   
            <div className="post">
-            <h2 style={{padding:"20px 0px"}}>This is the Post title</h2>
+            {children}
+            <h2 style={{padding:"20px 0px"}}>{content}</h2>
             <hr/>
-            <p style={{padding:"20px 0px"}}>This is the Post title</p>
+            <p style={{padding:"20px 0px"}}>{discrption}</p>
         </div>
        
       </div>
